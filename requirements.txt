@@ -1,0 +1,8 @@
+flask
+pandas
+geopandas
+folium
+shapely
+pyproj
+fiona
+gunicorn
